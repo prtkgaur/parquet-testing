@@ -68,7 +68,7 @@
 | json.parquet | A single optional BYTE_ARRAY column annotated with the JSON logical type (also carries the legacy converted type JSON). Four rows: `{"a":1}`, `{"a":1,"b":null}` (null field value inside a non-null document), `[1,null,3]` (null element inside an array), and a NULL row. See [note](#json-and-bson-logical-types) below. |
 | bson.parquet | A single optional BYTE_ARRAY column annotated with the BSON logical type (also carries the legacy converted type BSON). Three rows: BSON `{"a":1}`, `{"a":1,"b":null}` (null field value inside a non-null document), and a NULL row. See [note](#json-and-bson-logical-types) below. |
 | flba12_timestamp.parquet | Three `FIXED_LEN_BYTE_ARRAY(12)` columns annotated with `TIMESTAMP`. See [flba12_timestamp.md](flba12_timestamp.md) for details. |
-| pfor/ | Raw PFOR pages for INT32 and INT64 columns and the values each decodes to, with the script that writes them. See [pfor/README.md](pfor/README.md) for details. |
+| pfor/ | Raw PFOR pages for INT32 and INT64 columns, with and without the delta mode, and the values each decodes to, with the script that writes them. See [pfor/README.md](pfor/README.md) for details. |
 
 TODO: Document what each file is in the table above.
 
